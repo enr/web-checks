@@ -6,7 +6,7 @@
   "type": "module",
   "license": "MIT",
   "engines": {
-    "node": ">=20"
+    "node": ">=20.19.0"
   },
   "bin": {
     "web-checks": "./dist/cli/index.js"
@@ -42,19 +42,20 @@
     "@biomejs/biome": "^1.9.4",
     "@types/node": "^20.19.0",
     "ajv": "^8.20.0",
-    "tsup": "^8.3.5",
-    "tsx": "^4.23.0",
+    "tsup": "^8.5.1",
+    "tsx": "^4.23.16",
     "typescript": "^5.7.2",
-    "vitest": "^2.1.8"
+    "vite": "^7.3.8",
+    "vitest": "^4.1.12"
   },
   "packageManager": "pnpm@10.33.0",
   "pnpm": {
     "onlyBuiltDependencies": ["@biomejs/biome", "esbuild"]
   },
   "dependencies": {
-    "acorn": "^8.17.0",
+    "acorn": "^8.19.2",
     "acorn-walk": "^8.3.5",
-    "node-html-parser": "^8.0.4",
+    "node-html-parser": "^9.0.22",
     "picocolors": "^1.1.1",
     "playwright": "^1.61.1"
   }

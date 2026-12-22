@@ -40,7 +40,7 @@ node "$(npm root -g)/web-checks/node_modules/playwright/cli.js" install --only-s
 
 `PLAYWRIGHT_BROWSERS_PATH` chooses where the browser is installed and looked
 up: set it to the same directory for the install and for the runs to keep the
-browser next to web-checks (as poqa does in its cache). Node.js 20 or later.
+browser next to web-checks (as poqa does in its cache). Node.js 20.19 or later.
 
 From a checkout: `pnpm install && pnpm build`, then `node dist/cli/index.js`.
 
