@@ -41,7 +41,7 @@
   "devDependencies": {
     "@biomejs/biome": "^1.9.4",
     "@types/node": "^20.19.0",
-    "ajv": "^8.20.0",
+    "ajv": "^8.21.0",
     "tsup": "^8.5.1",
     "tsx": "^4.23.16",
     "typescript": "^5.7.2",
@@ -55,8 +55,8 @@
   "dependencies": {
     "acorn": "^8.19.2",
     "acorn-walk": "^8.3.5",
-    "node-html-parser": "^9.0.22",
+    "node-html-parser": "^9.0.23",
     "picocolors": "^1.1.1",
-    "playwright": "^1.61.1"
+    "playwright": "^1.66.1"
   }
 }
